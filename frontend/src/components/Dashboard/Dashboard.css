@@ -1,0 +1,110 @@
+:root {
+  --primary-color: #4a4aff;
+  --success-color: #28a745;
+  --warning-color: #ffc107;
+  --error-color: #dc3545;
+  --background-light: #f8f9fa;
+  --background-dark: #e9ecef;
+  --border-radius: 8px;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --transition: all 0.3s ease;
+}
+
+.dashboard-container {
+  padding: 2rem;
+  min-height: 100vh;
+  background-color: var(--background-light);
+}
+
+.dashboard-card {
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+  border-radius: var(--border-radius);
+  background: white;
+  height: 100%;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+}
+
+.dashboard-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 600px) {
+  .dashboard-container {
+    padding: 1rem;
+  }
+
+  .dashboard-card {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Responsive grid adjustments */
+@media (max-width: 960px) {
+  .dashboard-card {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Card content spacing */
+.dashboard-card-content {
+  padding: 1.5rem;
+}
+
+/* Icon styling */
+.dashboard-icon {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+/* Button styles */
+.dashboard-button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  border-radius: var(--border-radius);
+  transition: var(--transition);
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+}
+
+/* Section headers */
+.dashboard-section-header {
+  margin-bottom: 1.5rem;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+/* Statistics cards */
+.stat-card {
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: var(--border-radius);
+  background: white;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+}
+
+/* Loading states */
+.dashboard-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+}

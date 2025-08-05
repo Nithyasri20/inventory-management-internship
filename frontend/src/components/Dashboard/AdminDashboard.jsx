@@ -20,7 +20,7 @@ import {
   Settings as SettingsIcon,
   Security as SecurityIcon,
 } from '@mui/icons-material';
-import './Dashboard.css';
+import '../Dashboard/Dashboard.css';
 import UserManagement from './UserManagement';
 import CategoryManagement from './CategoryManagement';
 import InventoryOverview from './InventoryOverview';
